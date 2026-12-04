@@ -1,0 +1,78 @@
+[
+  {
+    "model": "accounts.product",
+    "pk": "hoodie",
+    "fields": {
+      "sku": "HUD-001",
+      "title": "The Afterdark Hoodie",
+      "category": "Hoodies",
+      "collection": "men",
+      "color": "Onyx Black",
+      "price": 2499,
+      "badge": "BEST SELLER",
+      "stock_s": 10,
+      "stock_m": 10,
+      "stock_l": 10,
+      "stock_xl": 10,
+      "published": true,
+      "position": 1
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "tee",
+    "fields": {
+      "sku": "TEE-001",
+      "title": "The Core Oversized Tee",
+      "category": "T-shirts",
+      "collection": "women",
+      "color": "Ash Grey",
+      "price": 1199,
+      "badge": "NEW",
+      "stock_s": 10,
+      "stock_m": 10,
+      "stock_l": 10,
+      "stock_xl": 10,
+      "published": true,
+      "position": 2
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "crewneck",
+    "fields": {
+      "sku": "SWT-001",
+      "title": "The District Sweatshirt",
+      "category": "Sweatshirts",
+      "collection": "boys",
+      "color": "Washed Charcoal",
+      "price": 1999,
+      "badge": "",
+      "stock_s": 10,
+      "stock_m": 10,
+      "stock_l": 10,
+      "stock_xl": 10,
+      "published": true,
+      "position": 3
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "jacket",
+    "fields": {
+      "sku": "JKT-001",
+      "title": "The Nightshift Varsity",
+      "category": "Jackets",
+      "collection": "girls",
+      "color": "Midnight / Stone",
+      "price": 3499,
+      "badge": "LIMITED",
+      "stock_s": 10,
+      "stock_m": 10,
+      "stock_l": 10,
+      "stock_xl": 10,
+      "published": true,
+      "position": 4
+    }
+  }
+]

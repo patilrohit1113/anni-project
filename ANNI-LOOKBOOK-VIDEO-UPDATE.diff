@@ -1,0 +1,7 @@
+ANNI LOOKBOOK VIDEO UPDATE (REVERTED)
+Date: 2026-12-03
+
+The temporary Kolkata walking scene was removed at the user's request. The
+original lookbook loop was restored from its pre-change copy; the temporary
+renderer and rollback copy were removed. The current lookbook video is again a
+short motion loop of `frontend/public/anni-lookbook.jpg`.

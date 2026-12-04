@@ -1,0 +1,78 @@
+[
+  {
+    "model": "accounts.product",
+    "pk": "harbour-polo",
+    "fields": {
+      "sku": "ANNI-M-POLO-001",
+      "title": "Harbour Cotton Polo",
+      "category": "Polo shirts",
+      "collection": "men",
+      "color": "Deep Navy",
+      "price": 1399,
+      "badge": "NEW",
+      "stock_s": 8,
+      "stock_m": 12,
+      "stock_l": 10,
+      "stock_xl": 6,
+      "published": true,
+      "position": 5
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "sage-cropped-hoodie",
+    "fields": {
+      "sku": "ANNI-W-HOOD-001",
+      "title": "Sage Cropped Hoodie",
+      "category": "Hoodies",
+      "collection": "women",
+      "color": "Soft Sage",
+      "price": 1899,
+      "badge": "",
+      "stock_s": 8,
+      "stock_m": 12,
+      "stock_l": 10,
+      "stock_xl": 6,
+      "published": true,
+      "position": 6
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "rust-play-tee",
+    "fields": {
+      "sku": "ANNI-B-TEE-001",
+      "title": "Everyday Play Tee",
+      "category": "T-shirts",
+      "collection": "boys",
+      "color": "Burnt Orange",
+      "price": 699,
+      "badge": "NEW",
+      "stock_s": 8,
+      "stock_m": 12,
+      "stock_l": 10,
+      "stock_xl": 6,
+      "published": true,
+      "position": 7
+    }
+  },
+  {
+    "model": "accounts.product",
+    "pk": "lavender-weekend-sweatshirt",
+    "fields": {
+      "sku": "ANNI-G-SWT-001",
+      "title": "Weekend Sweatshirt",
+      "category": "Sweatshirts",
+      "collection": "girls",
+      "color": "Soft Lavender",
+      "price": 1099,
+      "badge": "",
+      "stock_s": 8,
+      "stock_m": 12,
+      "stock_l": 10,
+      "stock_xl": 6,
+      "published": true,
+      "position": 8
+    }
+  }
+]

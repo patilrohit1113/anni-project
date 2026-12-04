@@ -1,0 +1,38 @@
+ANNI CAMPAIGN VIDEO REVISION
+Date: 2026-12-03
+
+WHAT CHANGED
+- Removed ANNI lettering overlays and the ending product-card shot.
+- The campaign uses clips of casual clothing: hoodies, T-shirts, and
+  sweatshirts. Its ending is the local Indian-children T-shirt studio clip.
+- The chosen ending is not a mohalla/galli walk because no matching local clip
+  was available. The user selected this closest local option.
+- Kept the original hero video and poster unchanged.
+- Updated AGENTS.md and HOODUI.md with the result and footage limitation.
+
+FILES ADDED
+  frontend/scripts/render_campaign.py
+  frontend/public/anni-casualwear-campaign.mp4
+  frontend/public/anni-casualwear-campaign-poster.jpg
+
+FILES REMOVED
+  frontend/scripts/print_campaign.py
+  frontend/public/anni-printed-campaign.mp4
+  frontend/public/anni-printed-campaign-poster.jpg
+
+SOURCE CHANGE
+  frontend/src/App.jsx
+- <CampaignMedia hero image="/anni-family-campaign-poster.jpg" video="/anni-family-campaign.mp4" alt="A black hoodie and a grey oversized T-shirt with ANNI printed on the chest" />
++ <CampaignMedia hero image="/anni-casualwear-campaign-poster.jpg" video="/anni-casualwear-campaign.mp4" alt="A woman wearing a grey hoodie outdoors" />
+
+HOW TO UNDO THIS TASK
+1. In frontend/src/App.jsx, replace the new CampaignMedia line above with the
+   old line shown above.
+2. Delete the three files listed under FILES ADDED.
+3. Remove the 2026-12-03 "Removed logos and product cards from the homepage
+   campaign" row from AGENTS.md.
+4. Remove the paragraphs in HOODUI.md describing the logo-free hero and
+   anni-casualwear-campaign.mp4.
+
+The original anni-family-campaign.mp4 and anni-family-campaign-poster.jpg were
+not modified, so restoring the old hero reference returns the previous media.
